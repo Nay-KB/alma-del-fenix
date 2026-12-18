@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alma del Fénix – Maine Coon</title>
+<meta name="claude:search" content="Website of a small Maine Coon cattery on Lake Constance, in German and English, styled like a luxury fashion house in black and white. Visitors browse the studs, queens and neuters as large name lists that reveal portraits, open detailed cat profiles, scroll sideways through cats looking for a home, read show results, the breeder's story and FAQs, and send an enquiry.">
+<meta name="description" content="Alma del Fénix – Maine Coon Zucht in Romanshorn am Bodensee.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Jost:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top" id="top">
+  <button class="menu" id="menu" aria-expanded="false" aria-controls="overlay"><span class="lines"><i></i><i></i></span><span data-t="menu"></span></button>
+  <a href="#start" class="mk" aria-label="Alma del Fénix"><img src="img/zeichen-schwarz.png" alt=""></a>
+  <div class="right">
+    <a href="#zuhause" class="hl" data-t="nHome"></a>
+    <div class="lang"><button data-lang="de">DE</button><button data-lang="en">EN</button></div>
+  </div>
+</header>
+
+<div class="overlay" id="overlay" hidden>
+  <div class="ov-in">
+    <nav class="ov-list" id="ov-list"></nav>
+    <figure class="ov-pic"><img id="ov-img" src="img/bavinia.jpg" alt=""></figure>
+  </div>
+  <div class="ov-foot" id="ov-foot"></div>
+</div>
+
+<main>
+  <section class="hero" id="start">
+    <div class="slides" id="slides"></div>
+    <img class="logo" src="img/logo-neu-gestapelt-weiss.png" alt="Alma del Fénix – Maine Coon">
+    <a class="down" href="#leitsatz" data-t="welcome"></a>
+  </section>
+
+  <section class="lead" id="leitsatz">
+    <p id="quote"></p>
+    <small data-t="tagline"></small>
+  </section>
+
+  <div id="families"></div>
+
+  <section class="runway dk" id="zuhause">
+    <header class="rw-head">
+      <div><h2 data-t="nHome"></h2><p data-t="homeSub"></p></div>
+      <div class="ctrl"><button data-s="-1" aria-label="←">←</button><button data-s="1" aria-label="→">→</button></div>
+    </header>
+    <div class="track" id="home-track" tabindex="0"></div>
+    <div id="litters"></div>
+  </section>
+
+  <section class="care">
+    <div class="care-pic"><img src="img/kitten-2024.jpg" alt=""></div>
+    <div class="care-text"><h2 data-t="careTitle"></h2><p data-t="care1"></p><p data-t="care2"></p></div>
+  </section>
+
+  <section class="spot dk" id="spotlight">
+    <h2>Spotlight Paws</h2>
+    <p class="spot-sub" data-t="spotSub"></p>
+    <div id="shows"></div>
+  </section>
+
+  <section class="story" id="geschichte">
+    <div class="st-l"><h2 data-t="storyTitle"></h2><blockquote id="story-quote"></blockquote></div>
+    <div class="st-r" id="story"></div>
+  </section>
+
+  <section class="miau" id="miau">
+    <h2 data-t="famTitle"></h2>
+    <p class="miau-sub" data-t="famSub"></p>
+    <div class="family" id="family"></div>
+  </section>
+
+  <section class="moments dk" id="augenblicke">
+    <header class="rw-head"><h2 data-t="galTitle"></h2><div class="ctrl"><button data-g="-1" aria-label="←">←</button><button data-g="1" aria-label="→">→</button></div></header>
+    <div class="track gal" id="gallery" tabindex="0"></div>
+  </section>
+
+  <section class="ask" id="fragen">
+    <div class="ask-l">
+      <h2 data-t="faqTitle"></h2>
+      <div id="faq"></div>
+    </div>
+    <div class="ask-r">
+      <form id="anfrage" class="form" novalidate>
+        <h3 data-t="formTitle"></h3>
+        <p class="small" data-t="formSub"></p>
+        <label><span data-t="fName"></span><input id="f-name" autocomplete="name"></label>
+        <label><span data-t="fMail"></span><input id="f-mail" type="email" autocomplete="email"></label>
+        <label><span data-t="fPlace"></span><input id="f-ort"></label>
+        <label><span data-t="fAbout"></span><select id="f-about"></select></label>
+        <label><span data-t="fHome"></span><textarea id="f-text" rows="4"></textarea></label>
+        <button class="btn" type="submit" data-t="fSend"></button>
+        <div id="f-out" class="out" hidden></div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="foot" id="kontakt">
+  <img src="img/logo-neu-schwarz.png" alt="Alma del Fénix">
+  <h2 data-t="contactTitle"></h2>
+  <div class="links" id="links"></div>
+  <p id="addr"></p>
+  <p class="clubs" id="clubs"></p>
+</footer>
+
+<dialog id="profile" class="profile"></dialog>
+<dialog id="lightbox" class="lightbox"></dialog>
+<div class="float" id="float" aria-hidden="true"></div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('#f-name,#f-mail,#f-ort,#f-about,#f-text').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
