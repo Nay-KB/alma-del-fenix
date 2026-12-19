@@ -105,14 +105,14 @@ const UEBER_MICH = {
     de: [
       "Eigentlich wollte ich nur zwei Maine Coons. Zwei sanfte Riesen, die mein Leben teilen, mich morgens begrüssen und abends neben mir einschlafen. 2015 zogen DC, mein Dark Chocolate, und Untamo bei mir ein und haben mein Herz im Sturm erobert.",
       "Aus Liebe wurde Leidenschaft. Ich trat dem Maine Coon Club der Schweiz bei, reiste mit DC an internationale Ausstellungen und tauchte immer tiefer ein in die Welt dieser wunderbaren Rasse. Irgendwann wusste ich: Ich möchte selbst dazu beitragen, dass es gesunde, typvolle Maine Coons mit einem wunderbaren Wesen gibt.",
-      "2016 kam Chiara v. Marquis'Zaro zu mir, meine erste Zuchtkätzin. Eine erfahrene Züchterin und ein erfahrener Züchter haben mich an die Hand genommen und mir so vieles beigebracht, wofür ich bis heute dankbar bin.",
+      "2016 kam Chiara v. Marquis'Zaro zu mir, meine erste Zuchtkätzin. Ein erfahrenes Züchterpärchen hat mich an die Hand genommen und mir so vieles beigebracht, wofür ich bis heute dankbar bin.",
       "Seit Herbst 2019 leben wir in unserem Haus in Romanshorn am Bodensee. Hier wachsen meine Kitten mitten im Familienleben auf, mit viel Platz, viel Nähe und noch mehr Liebe. Jedes einzelne begleite ich mit offenem Herzen, und wenn es in sein neues Zuhause zieht, geht ein kleines Stück von mir mit. Darum freue ich mich über jedes Miau aus der Ferne.",
       "Alma del Fénix ist eine registrierte und kontrollierte Zucht, Mitglied bei KECB, FFH und FIFe."
     ],
     en: [
       "All I really wanted was two Maine Coons. Two gentle giants to share my life, to greet me in the morning and fall asleep next to me at night. In 2015 DC, my Dark Chocolate, and Untamo moved in, and they stole my heart in no time.",
       "Love turned into passion. I joined the Swiss Maine Coon club, travelled to international cat shows with DC and fell deeper and deeper into the world of this wonderful breed. At some point I knew: I want to help bring healthy, typey Maine Coons with a wonderful nature into the world myself.",
-      "In 2016 Chiara v. Marquis'Zaro came to me, my first breeding queen. Two experienced breeders, a woman and a man, took me by the hand and taught me so much, and I am grateful to them to this day.",
+      "In 2016 Chiara v. Marquis'Zaro came to me, my first breeding queen. An experienced breeding couple took me by the hand and taught me so much, and I am grateful to them to this day.",
       "Since autumn 2019 we have lived in our house in Romanshorn on Lake Constance. Here my kittens grow up in the middle of family life, with lots of space, lots of closeness and even more love. I care for every single one with an open heart, and when one moves to its new home, a little piece of me goes with it. That is why every meow from afar means so much to me.",
       "Alma del Fénix is a registered and inspected cattery, member of KECB, FFH and FIFe."
     ]
