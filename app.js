@@ -64,7 +64,7 @@ const T = {
   const looks = (list, src) => list.map(([k, i]) => `<button class="look" data-src="${src}" data-i="${i}">${pic(k.bild, k.ruf)}<span class="vn">${esc(k.name)}</span><span class="info"><b>${esc(k.ruf)}</b><span>${esc(t("role")[k.art || k.gruppe])}${k.status ? " · " + esc(t("st")[k.status]) : ""}</span></span></button>`).join("");
 
   /* Start: wechselnde Fotos */
-  const heroPics = KATZEN.filter(k => k.bild).map(k => k.bild);
+  const heroPics = (typeof HERO !== "undefined" && HERO.length) ? HERO : KATZEN.filter(k => k.bild).map(k => k.bild);
   $("slides").innerHTML = heroPics.map((b, i) => `<img src="img/${esc(b)}" alt="" class="${i ? "" : "on"}">`).join("");
   let si = 0;
   if (!reduce && heroPics.length > 1) setInterval(() => { const im = $("slides").children; im[si].classList.remove("on"); si = (si + 1) % im.length; im[si].classList.add("on"); }, 4500);

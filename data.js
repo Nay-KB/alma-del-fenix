@@ -85,6 +85,9 @@ const WUERFE = [
 ];
 
 /* ---------- Galerie ---------- */
+// Grosse Bilder für den Einstieg oben (nur Fotos mit hoher Auflösung, mind. ca. 2000 px breit)
+const HERO = ["galerie-8.jpg", "kitten-2024.jpg", "galerie-9.jpg", "galerie-5.jpg", "galerie-3.jpg"];
+
 const GALERIE = [
   "galerie-1.jpg", "galerie-2.jpg", "galerie-3.jpg", "galerie-4.jpg", "galerie-5.jpg",
   "galerie-6.jpg", "galerie-7.jpg", "galerie-8.jpg", "galerie-9.jpg", "kitten-2024.jpg"
