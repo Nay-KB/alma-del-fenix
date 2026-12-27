@@ -60,7 +60,7 @@ const T = {
   const fmtDate = d => { if (!d) return ""; const [y, m, dd] = d.split("-").map(Number); return new Date(y, m - 1, dd).toLocaleDateString(lang === "de" ? "de-CH" : "en-GB", { day: "numeric", month: "long", year: "numeric" }); };
   const K = SITE.kontakt;
   const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const pic = (b, alt) => b ? `<img src="img/${esc(b)}" alt="${esc(alt)}" loading="lazy">` : `<div class="ph"><img src="img/zeichen-schwarz.png" alt=""></div>`;
+  const pic = (b, alt) => b ? `<img src="img/${esc(b)}" alt="${esc(alt)}" loading="lazy">` : `<div class="ph"><img src="img/zeichen.svg" alt=""></div>`;
   const looks = (list, src) => list.map(([k, i]) => `<button class="look" data-src="${src}" data-i="${i}">${pic(k.bild, k.ruf)}<span class="vn">${esc(k.name)}</span><span class="info"><b>${esc(k.ruf)}</b><span>${esc(t("role")[k.art || k.gruppe])}${k.status ? " · " + esc(t("st")[k.status]) : ""}</span></span></button>`).join("");
 
   /* Start: wechselnde Fotos */
